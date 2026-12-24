@@ -36,4 +36,4 @@
 
 Пример вывода метода:
 
-https://github.com/to0ken/sigma_pocana_67/blob/main/666.jpg
+![фото работы](https://github.com/to0ken/sigma_pocana_67/blob/main/666.jpg)
